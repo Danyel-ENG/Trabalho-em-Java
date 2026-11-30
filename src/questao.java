@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class questao {
 
     private String pergunta;
@@ -26,3 +28,5 @@ public class questao {
         return alternativas[respostaCorreta - 1];
     }
 }
+
+

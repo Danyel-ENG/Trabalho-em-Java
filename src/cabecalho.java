@@ -10,7 +10,7 @@ public class cabecalho {
         System.out.println("Aluno: Danyel da Silva");
         System.out.println("Professor: Brenno Pimenta");
         System.out.println("Serie: ESNA");
-        System.out.println("Tema: Jogos Souls da FromSoftware");
+        System.out.println("Tema: Jogos Soulsborne da FromSoftware");
 
         System.out.println("======================================");
         System.out.println();
