@@ -154,7 +154,7 @@ public class principal {
                 ),
 
                 new questao(
-                        "qual o nome da  katana utilizada por sekiro?",
+                        "qual o nome da katana utilizada por sekiro?",
                         new String[]{
                                 "Kusabimaru",
                                 "Lâmina Mortal",
